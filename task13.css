@@ -1,0 +1,36 @@
+nav{
+    height: 100px;
+    width: 100%;
+    border: 1px solid black ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 25%;
+    box-shadow: 3px 3px 3px 3px;
+
+
+}
+ul{
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    
+}
+
+button{
+    height: 40px;
+    width: 91px;
+    align-items: end;
+    display: flex;
+    justify-content: end;
+    margin-right: 10px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 20px;
+    align-items: center;
+
+}
+h1{
+    margin-left: 20px;
+}

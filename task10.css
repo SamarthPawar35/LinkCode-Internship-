@@ -1,0 +1,70 @@
+#parent{
+    height: 750px;
+    width: 100%;
+    border: 1px solid black ;
+    /*background-image: url(./the_netflix_login_background_canada_2024__by_logofeveryt_dh0w8qv-fullview.jpg);
+    background-color:rgba(0 0 0 0.5);*/
+}
+
+#a1{
+    height: 100px;
+    width: 100%;
+    border: 1px solid black ;
+    display: inline-block;
+
+}
+
+#a2{
+    position: relative;
+    left: 50px;
+    top: 10px;
+    font-size: 50px;
+    color: red;
+    
+}
+
+#lang{
+    position: relative;
+    left: 90%;
+    bottom: 75%;
+    right: 30px;
+}
+
+#main{
+    position: relative;
+    height: 600px;
+    width: 600px;
+    border: 1px solid black ;
+    left: 30%;
+    bottom: 10%;
+}
+
+#h1{
+    position: relative;
+    top: 25%;
+    font-size: 65px;
+    left: 50px;
+
+}
+h3{
+    position: relative;
+    top: 20%;
+    left: 25%;
+    font-size: 20px;
+    
+}
+#h32{
+    top: 22%;
+    position: relative;
+    font-size: 18px;
+    text-align: center;
+    left: 1%;
+}
+
+#e{
+    position: relative;
+    top: 25%;
+    left: 10%;
+    height: 55px;
+    width: 360px;
+}
